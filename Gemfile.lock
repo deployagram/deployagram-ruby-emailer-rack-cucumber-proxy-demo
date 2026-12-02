@@ -32,6 +32,16 @@ GEM
     cucumber-query (16.4.0)
       cucumber-messages (>= 34.1, < 36)
     cucumber-tag-expressions (11.2.0)
+    deployagram-core (0.1.0)
+      deployagram-logger-client (= 0.1.0)
+    deployagram-cucumber (0.1.1)
+      deployagram-core (= 0.1.0)
+      deployagram-environment (= 0.1.1)
+      deployagram-logger-client (= 0.1.0)
+    deployagram-environment (0.1.1)
+      deployagram-core (= 0.1.0)
+      deployagram-logger-client (= 0.1.0)
+    deployagram-logger-client (0.1.0)
     diff-lcs (2.0.0)
     dotenv (3.2.0)
     drb (2.2.3)
@@ -85,6 +95,10 @@ PLATFORMS
 
 DEPENDENCIES
   cucumber
+  deployagram-core (= 0.1.0)
+  deployagram-cucumber (= 0.1.1)
+  deployagram-environment (= 0.1.1)
+  deployagram-logger-client (= 0.1.0)
   dotenv
   minitest
   puma
@@ -103,6 +117,10 @@ CHECKSUMS
   cucumber-messages (34.2.1) sha256=1de715dfeaa237939b8ab008987d3fbf3118ba32a86d844fd1503396ecc5bf7e
   cucumber-query (16.4.0) sha256=fe71ab0b45c4149dd35508a5c68e3d1bd7c37b4b7e1e65399f26e261ac443628
   cucumber-tag-expressions (11.2.0) sha256=b010de26fed82662a311e95b8bc97d621902594e4f42df827a9892bcf186b0ae
+  deployagram-core (0.1.0) sha256=aed94d4f7b18d94bf084e1dfb4fd63e1c499f26b25ec56f9f06fdd8bcd76bfe9
+  deployagram-cucumber (0.1.1) sha256=5f2614fccf64523955ef2983b8f7f7541a0e044bb0e14c71137321919f6558dc
+  deployagram-environment (0.1.1) sha256=bb36240739ac86bb07d7596c76a19b49d097f72943a082ae553f82d5792739ee
+  deployagram-logger-client (0.1.0) sha256=01c10af447c35057a93d5e481e29511161e4a285c5e9a2472010f534a76a5a22
   diff-lcs (2.0.0) sha256=708a5d52ec2945b50f8f53a181174aa1ef2c496edf81c05957fe956dabb363d5
   dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
