@@ -6,15 +6,15 @@ EMAIL_JSON = <<~JSON.freeze
   }
 JSON
 
-When("EmailClient posts a valid email to the Emailer") do
+When("DontForget posts a valid email to the Emailer") do
   @response = send_request(:post, body: EMAIL_JSON)
 end
 
-When("EmailClient posts a body that is not JSON to the Emailer") do
+When("DontForget posts a body that is not JSON to the Emailer") do
   @response = send_request(:post, body: "this is not json")
 end
 
-When("EmailClient sends a GET request to the Emailer") do
+When("DontForget sends a GET request to the Emailer") do
   @response = send_request(:get)
 end
 
